@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#070908" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <title>إلى مهرا — حكاية صغيرة</title>
+  <link rel="stylesheet" href="./style.css?v=1" />
+</head>
+<body>
+  <main id="stage" class="stage" aria-label="حكاية صغيرة لمهرا">
+    <button id="sound-toggle" class="sound-btn" type="button" aria-label="تشغيل الصوت" aria-pressed="false" title="تشغيل أو إيقاف الصوت">
+      <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <line x1="22" y1="9" x2="16" y2="15"></line><line x1="16" y1="9" x2="22" y2="15"></line>
+      </svg>
+      <svg class="icon-playing" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      </svg>
+    </button>
+
+    <audio id="poem-audio" src="./assets/poem_voice.mp3" preload="auto"></audio>
+    <audio id="memory-audio" src="./assets/memories/mahra_voice.mp3" preload="metadata"></audio>
+
+    <section class="bouquet-panel" aria-label="زهرة متفتحة">
+      <canvas id="bouquet-canvas"></canvas>
+      <div class="bouquet-seam" aria-hidden="true"></div>
+      <div class="intro-card" dir="rtl">
+        <span class="intro-overline">هدية صغيرة</span>
+        <h1>إلى مهرا</h1>
+        <span class="intro-subline">من القلب، بكل محبة</span>
+      </div>
+    </section>
+
+    <section class="code-panel" aria-label="سطر من حكاية الزهرة">
+      <div class="code-fade-top" aria-hidden="true"></div>
+      <div id="code-viewport" class="code-viewport"><div id="code-lines" class="code-lines"></div></div>
+    </section>
+
+    <div id="poet-backdrop" class="poet-backdrop" aria-hidden="true">
+      <img class="poet-bg-img" src="./assets/poet_bg.jpg" alt="" />
+      <canvas id="poet-fx" class="poet-fx"></canvas>
+      <div class="poet-vignette"></div>
+    </div>
+
+    <div id="envelope-layer" class="envelope-layer" aria-hidden="true">
+      <div class="env-box">
+        <button id="envelope-btn" class="envelope" type="button" aria-label="افتحي الرسالة">
+          <span class="env-body"></span><span class="env-flap"></span><span class="env-seal"></span>
+        </button>
+        <span id="env-hint" class="env-hint" lang="ar">اضغطي لفتح الرسالة</span>
+      </div>
+    </div>
+
+    <div id="paper-layer" class="paper-layer" aria-hidden="true">
+      <article id="paper" class="paper" aria-label="قصيدة إلى مهرا" dir="rtl" lang="ar">
+        <span class="paper-ornament" aria-hidden="true"></span>
+        <p class="paper-kicker">كلمات من قصيدة</p>
+        <p id="poem-text" class="poem-text" dir="rtl" lang="ar"></p>
+        <p class="paper-signature">إلى مهرا، بمحبة</p>
+        <span class="paper-ornament" aria-hidden="true"></span>
+      </article>
+    </div>
+
+    <section id="memories-layer" class="memories-layer" aria-hidden="true" aria-label="لحظات لمهرا">
+      <div class="memories-bg" aria-hidden="true"></div>
+      <header class="memories-header" dir="rtl" lang="ar">
+        <div class="memories-title-wrap"><span class="memories-kicker">لحظات جميلة</span><h2 class="memories-title">لمَهرا</h2></div>
+        <span id="mem-counter" class="memories-counter">١ / ٧</span>
+      </header>
+      <div id="mem-progress-segments" class="mem-progress-segments" aria-hidden="true"></div>
+      <div class="memories-stage">
+        <div id="memories-viewport" class="memories-viewport">
+          <div id="memories-track" class="memories-track"></div>
+          <button id="mem-prev" class="mem-nav mem-nav-prev" type="button" aria-label="الصورة السابقة">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button id="mem-next" class="mem-nav mem-nav-next" type="button" aria-label="الصورة التالية">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+        <div class="mem-caption-card" dir="rtl" lang="ar"><span class="mem-caption-ornament" aria-hidden="true"></span><p id="mem-caption" class="mem-caption"></p></div>
+        <div class="mem-controls" dir="rtl" lang="ar">
+          <button id="mem-voice-btn" class="mem-voice-btn" type="button" aria-label="تشغيل أو إيقاف التسجيل الصوتي">
+            <span class="mem-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="mem-voice-label">اسمعي الرسالة</span>
+          </button>
+          <div id="mem-dots" class="mem-dots" role="tablist" aria-label="شرائح الذكريات"></div>
+        </div>
+      </div>
+      <footer class="memories-footer" dir="rtl" lang="ar">
+        <button id="mem-reopen-letter" class="ghost-btn" type="button"><span>القصيدة</span></button>
+        <button id="mem-replay" class="ghost-btn" type="button"><span>أعيدي الذكريات</span></button>
+        <button id="mem-replay-all" class="ghost-btn" type="button"><span>من البداية</span></button>
+      </footer>
+    </section>
+
+    <div id="replay-tools" class="replay-tools" aria-hidden="true" dir="rtl" lang="ar">
+      <button id="open-memories" class="ghost-btn" type="button"><span>الذكريات</span></button>
+      <button id="reopen-letter" class="ghost-btn" type="button"><span>القصيدة</span></button>
+      <button id="replay-all" class="ghost-btn" type="button"><span>من البداية</span></button>
+    </div>
+  </main>
+  <script src="./bouquet.js?v=1"></script>
+  <script src="./code-hud.js?v=1"></script>
+  <script src="./audio.js?v=1"></script>
+  <script src="./letter.js?v=1"></script>
+  <script src="./memories.js?v=1"></script>
+</body>
+</html>
