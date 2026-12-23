@@ -40,11 +40,11 @@
       { text: "حسنك", at: 14.14, accent: true }, { text: "أصلًا", at: 14.62 }, { text: "منبهر", at: 15.12, accent: true },
     ],
     [
-      { text: "أنتِ", at: 15.76 }, { text: "قصيدة", at: 16.08, accent: true }, { text: "عشتها", at: 16.44 },
+      { text: "أنتِ", at: 15.76 }, { text: "عشتها", at: 16.44 },
       { text: "صوت", at: 16.88, accent: true }, { text: "وصور", at: 17.42, accent: true },
     ],
     [
-      { text: "يا", at: 18.22 }, { text: "أجمل", at: 18.48, accent: true }, { text: "قصيدة", at: 18.80 },
+      { text: "يا", at: 18.22 }, { text: "أجمل", at: 18.48, accent: true },
       { text: "عاشت", at: 19.15, accent: true }, { text: "بوسط", at: 19.48 }, { text: "الخير", at: 19.96, accent: true },
     ],
   ];
