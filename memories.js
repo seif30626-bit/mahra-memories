@@ -88,8 +88,8 @@
         frame.appendChild(card); finaleWords[index] = pairs;
       } else {
         const image = document.createElement("img");
-        image.className = "mem-media"; image.src = item.src; image.alt = item.caption;
-        image.loading = index === 0 ? "eager" : "lazy"; image.decoding = "async";
+        image.className = "mem-media"; image.loading = "eager"; image.decoding = "async";
+        image.src = item.src; image.alt = item.caption;
         image.style.objectPosition = item.position || "50% 50%";
         frame.appendChild(image); videoElements[index] = null;
       }
