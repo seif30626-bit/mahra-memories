@@ -16,15 +16,15 @@
   // Onsets follow its spoken line ranges; individual word onsets are lightly distributed within each line.
   const POEM_LINES = [
     [
-      { text: "أنتِ", at: 0.32 }, { text: "أجمل", at: 0.74, accent: true }, { text: "من", at: 1.12 },
+      { text: "انتي", at: 0.32 }, { text: "اجمل", at: 0.74, accent: true }, { text: "من", at: 1.12 },
       { text: "تفاصيل", at: 1.56 }, { text: "العمر", at: 2.04, accent: true },
     ],
     [
-      { text: "وأنتِ", at: 2.94 }, { text: "أجمل", at: 3.28, accent: true }, { text: "من", at: 3.67 },
+      { text: "وانتي", at: 2.94 }, { text: "اجمل", at: 3.28, accent: true }, { text: "من", at: 3.67 },
       { text: "بهالدنيا", at: 4.04 }, { text: "عبر", at: 4.58, accent: true },
     ],
     [
-      { text: "ما", at: 5.74 }, { text: "لعيني", at: 6.00 }, { text: "في", at: 6.35 },
+      { text: "مال", at: 5.74 }, { text: "عيني", at: 6.00 }, { text: "في", at: 6.35 },
       { text: "هوى", at: 6.69, accent: true }, { text: "غيرك", at: 7.03 }, { text: "نظر", at: 7.50, accent: true },
     ],
     [
@@ -32,20 +32,20 @@
       { text: "هوى", at: 8.94, accent: true }, { text: "غيرك", at: 9.20 }, { text: "شعر", at: 9.53, accent: true },
     ],
     [
-      { text: "إليا", at: 9.74 }, { text: "حضرتي", at: 10.09, accent: true }, { text: "غاب", at: 10.53 },
+      { text: "اليا", at: 9.74 }, { text: "حضرتي", at: 10.09, accent: true }, { text: "غاب", at: 10.53 },
       { text: "عنا", at: 10.91 }, { text: "القمر", at: 11.45, accent: true },
     ],
     [
       { text: "حتى", at: 13.06 }, { text: "القمر", at: 13.40, accent: true }, { text: "في", at: 13.83 },
-      { text: "حسنك", at: 14.14, accent: true }, { text: "أصلًا", at: 14.62 }, { text: "منبهر", at: 15.12, accent: true },
+      { text: "حسنك", at: 14.14, accent: true }, { text: "اصلاً", at: 14.62 }, { text: "منبهر", at: 15.12, accent: true },
     ],
     [
-      { text: "أنتِ", at: 15.76 }, { text: "عشتها", at: 16.44 },
+      { text: "انتي", at: 15.76 }, { text: "قصيدة", at: 16.10, accent: true }, { text: "عشتها", at: 16.44 },
       { text: "صوت", at: 16.88, accent: true }, { text: "وصور", at: 17.42, accent: true },
     ],
     [
-      { text: "يا", at: 18.22 }, { text: "أجمل", at: 18.48, accent: true },
-      { text: "عاشت", at: 19.15, accent: true }, { text: "بوسط", at: 19.48 }, { text: "الخير", at: 19.96, accent: true },
+      { text: "يا", at: 18.22 }, { text: "اجمل", at: 18.48, accent: true }, { text: "قصيدة", at: 18.82 },
+      { text: "عاشت", at: 19.15, accent: true }, { text: "بوسط", at: 19.48 }, { text: "الخبر", at: 19.96, accent: true },
     ],
   ];
   const CODE_RETIRE_AT = 13.8;
