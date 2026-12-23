@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <title>إلى مهرا — حكاية صغيرة</title>
-  <link rel="stylesheet" href="./style.css?v=2" />
+  <link rel="stylesheet" href="./style.css?v=3" />
 </head>
 <body>
   <main id="stage" class="stage" aria-label="حكاية صغيرة لمهرا">
@@ -29,9 +29,11 @@
     <section class="bouquet-panel" aria-label="زهرة متفتحة">
       <canvas id="bouquet-canvas"></canvas>
       <div class="bouquet-seam" aria-hidden="true"></div>
-      <div class="intro-card" dir="rtl">
-        <h1>إلى مهرا</h1>
-      </div>
+    </section>
+
+    <section class="code-panel" dir="ltr" aria-label="سطر من حكاية الزهرة">
+      <div class="code-fade-top" aria-hidden="true"></div>
+      <div id="code-viewport" class="code-viewport"><div id="code-lines" class="code-lines"></div></div>
     </section>
 
     <div id="poet-backdrop" class="poet-backdrop" aria-hidden="true">
@@ -96,6 +98,7 @@
     </div>
   </main>
   <script src="./bouquet.js?v=1"></script>
+  <script src="./code-hud.js?v=1"></script>
   <script src="./audio.js?v=2"></script>
   <script src="./letter.js?v=3"></script>
   <script src="./memories.js?v=1"></script>

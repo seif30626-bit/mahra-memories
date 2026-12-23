@@ -103,17 +103,17 @@ body {
   display: block;
 }
 
-/* ── Act One: Bouquet ─────────────────────────────────────── */
+/* ── Act One: Bouquet + Live Python Code ──────────────────── */
 .bouquet-panel {
   position: relative;
-  flex: 1 1 100%;
+  flex: 1 1 78%;
   min-height: 0;
   width: 100%;
   padding-top: max(6px, env(safe-area-inset-top));
   overflow: hidden;
   background: var(--bg);
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
   transition: flex-basis 1.25s cubic-bezier(0.4, 0, 0.2, 1), padding-top 1.25s ease, transform 1.2s cubic-bezier(0.4, 0, 0.2, 1), filter 1.2s ease;
   will-change: transform, filter;
@@ -124,8 +124,8 @@ body {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  object-position: center center;
-  transform: none;
+  object-position: center bottom;
+  transform: translateY(4px);
   image-rendering: auto;
 }
 
