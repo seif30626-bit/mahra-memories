@@ -11,7 +11,7 @@
 </head>
 <body>
   <main id="stage" class="stage" aria-label="حكاية صغيرة لمهرا">
-    <button id="sound-toggle" class="sound-btn" type="button" aria-label="تشغيل الصوت" aria-pressed="false" title="تشغيل أو إيقاف الصوت">
+    <button id="sound-toggle" class="sound-btn" type="button" aria-label="تشغيل الموسيقى" aria-pressed="false" title="تشغيل / إيقاف الموسيقى (M)">
       <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
         <line x1="22" y1="9" x2="16" y2="15"></line><line x1="16" y1="9" x2="22" y2="15"></line>
@@ -22,6 +22,7 @@
       </svg>
     </button>
 
+    <audio id="bg-music" src="./assets/music.mp3?v=1" loop preload="auto"></audio>
     <audio id="poem-audio" src="./assets/poem_voice.mp3" preload="auto"></audio>
     <audio id="memory-audio" src="./assets/memories/mahra_voice.mp3" preload="metadata"></audio>
 
@@ -31,7 +32,6 @@
       <div class="intro-card" dir="rtl">
         <span class="intro-overline">هدية صغيرة</span>
         <h1>إلى مهرا</h1>
-        <span class="intro-subline">من القلب، بكل محبة</span>
       </div>
     </section>
 
@@ -56,11 +56,9 @@
     </div>
 
     <div id="paper-layer" class="paper-layer" aria-hidden="true">
-      <article id="paper" class="paper" aria-label="قصيدة إلى مهرا" dir="rtl" lang="ar">
+      <article id="paper" class="paper" aria-label="رسالة إلى مهرا" dir="rtl" lang="ar">
         <span class="paper-ornament" aria-hidden="true"></span>
-        <p class="paper-kicker">كلمات من قصيدة</p>
         <p id="poem-text" class="poem-text" dir="rtl" lang="ar"></p>
-        <p class="paper-signature">إلى مهرا، بمحبة</p>
         <span class="paper-ornament" aria-hidden="true"></span>
       </article>
     </div>
@@ -91,7 +89,7 @@
         </div>
       </div>
       <footer class="memories-footer" dir="rtl" lang="ar">
-        <button id="mem-reopen-letter" class="ghost-btn" type="button"><span>القصيدة</span></button>
+        <button id="mem-reopen-letter" class="ghost-btn" type="button"><span>الرسالة</span></button>
         <button id="mem-replay" class="ghost-btn" type="button"><span>أعيدي الذكريات</span></button>
         <button id="mem-replay-all" class="ghost-btn" type="button"><span>من البداية</span></button>
       </footer>
@@ -99,13 +97,13 @@
 
     <div id="replay-tools" class="replay-tools" aria-hidden="true" dir="rtl" lang="ar">
       <button id="open-memories" class="ghost-btn" type="button"><span>الذكريات</span></button>
-      <button id="reopen-letter" class="ghost-btn" type="button"><span>القصيدة</span></button>
+      <button id="reopen-letter" class="ghost-btn" type="button"><span>الرسالة</span></button>
       <button id="replay-all" class="ghost-btn" type="button"><span>من البداية</span></button>
     </div>
   </main>
   <script src="./bouquet.js?v=1"></script>
   <script src="./code-hud.js?v=1"></script>
-  <script src="./audio.js?v=1"></script>
+  <script src="./audio.js?v=2"></script>
   <script src="./letter.js?v=1"></script>
   <script src="./memories.js?v=1"></script>
 </body>
